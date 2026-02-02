@@ -1,6 +1,6 @@
-# DANCE: Test-Time Adaptation for Text-Attributed Graphs
+# DANCE: Dynamic Representative Caching with Cyclic Retrieval for Test-time Adaptation of Graph Multi-modal Models
 
-This repository contains the implementation of **DANCE** (Dynamic Adaptation with Neighbor-aware Contrastive Ensemble), a test-time adaptation method for text-attributed graphs.
+This repository contains the implementation of **DANCE** (DANCE: Dynamic Representative Caching with Cyclic Retrieval for Test-time Adaptation of Graph Multi-modal Models), a test-time adaptation method for text-attributed graphs.
 
 ## Requirements
 
@@ -60,4 +60,5 @@ Results will be saved to `logs/` directory.
 Due to space limitations, we only include the **Cora** dataset in this repository.
 
 The framework supports additional datasets with the same preprocessing pipeline.
+
 
