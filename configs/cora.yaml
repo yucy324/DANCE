@@ -1,0 +1,30 @@
+# Configuration for Cora dataset
+
+# Random walk sampling
+restart: 0.5
+sampler: "khop"
+walk_steps: 64
+k: 3
+
+# Training settings
+lr: 0.0001
+weight_decay: 0.00001
+batch_size: 64
+
+# Multi-view generation
+num_views: 5
+
+# Fine-grained retrieval
+k_d: 10  # Top-K_D descriptions
+k_s: 3   # Top-K_S neighbors from memory bank
+alpha: 0.7  # Feature smoothing factor
+percentile: 0.75
+
+# Memory bank filtering
+tau_vote: 0.8   # Majority voting threshold
+tau_var: 0.01   # Variance threshold
+tau_ent: 0.1    # Entropy threshold
+
+
+tau_text_sim: 0.25  # Text alignment threshold (cosine similarity with predicted class)
+tau_margin: 0.05    # Margin threshold (top-1 vs top-2 similarity gap)

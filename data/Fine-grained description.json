@@ -1,0 +1,2990 @@
+[
+    {
+        "dataset": "cora",
+        "description": {
+            "Case Based": [
+                [
+                    "this paper has a topic on Case Based reasoning which solves problems by utilizing specific knowledge of previously encountered cases."
+                ],
+                [
+                    "this paper has a topic on Case Based approaches that focus on finding similar past cases to reuse in new situations."
+                ],
+                [
+                    "this paper has a topic on Case Based methodology emphasizing the idea of learning from past concrete experiences."
+                ],
+                [
+                    "this paper has a topic on Case Based reasoning applied to domains like medical diagnosis and legal decision-making."
+                ],
+                [
+                    "this paper has a topic on Case Based systems that store and retrieve specific problem-solving instances."
+                ],
+                [
+                    "this paper has a topic on Case Based techniques involving the adaptation of old solutions to fit current problems."
+                ],
+                [
+                    "this paper has a topic on Case Based learning which is often referred to as instance-based or lazy learning."
+                ],
+                [
+                    "this paper has a topic on Case Based algorithms that rely on similarity measures such as k-nearest neighbors."
+                ],
+                [
+                    "this paper has a topic on Case Based retention strategies for managing a memory of past problem cases."
+                ],
+                [
+                    "this paper has a topic on Case Based revision processes to evaluate and correct a proposed solution."
+                ],
+                [
+                    "this paper has a topic on Case Based reasoning for interpretability by providing precedent examples."
+                ],
+                [
+                    "this paper has a topic on Case Based integration with other artificial intelligence planning methods."
+                ],
+                [
+                    "this paper has a topic on Case Based applications in help-desk automation and customer support systems."
+                ],
+                [
+                    "this paper has a topic on Case Based logic where the primary inference mechanism is analogy rather than deduction."
+                ],
+                [
+                    "this paper has a topic on Case Based indexing schemes to efficiently retrieve relevant historical data."
+                ],
+                [
+                    "this paper has a topic on Case Based models that minimize explicit generalization during the training phase."
+                ]
+            ],
+            "Genetic Algorithms": [
+                [
+                    "this paper has a topic on Genetic Algorithms which are optimization methods inspired by natural selection."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms utilizing evolutionary operators such as mutation and crossover."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms that simulate the process of biological evolution to generate solutions."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms designed to search large and complex solution spaces effectively."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms employing fitness functions to evaluate candidate solutions."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms for solving non-differentiable or discontinuous optimization problems."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms that use population-based search strategies rather than single-point iteration."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms involving the selection mechanism to propagate high-quality traits."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms applied to feature selection and dimensionality reduction tasks."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms for hyperparameter tuning in complex machine learning models."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms focused on the theoretical convergence analysis of evolutionary strategies."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms implementing inheritance mechanisms to pass information to the next generation."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms for multi-objective optimization finding Pareto optimal frontiers."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms used in robotics for evolving control strategies and behaviors."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms exploring schema theory and building blocks of solutions."
+                ],
+                [
+                    "this paper has a topic on Genetic Algorithms hybridizing with local search methods (memetic algorithms)."
+                ]
+            ],
+            "Neural Networks": [
+                [
+                    "this paper has a topic on Neural Networks modeled after the biological structure of the human brain."
+                ],
+                [
+                    "this paper has a topic on Neural Networks composed of interconnected layers of nodes or neurons."
+                ],
+                [
+                    "this paper has a topic on Neural Networks designed to learn complex patterns from observational data."
+                ],
+                [
+                    "this paper has a topic on Neural Networks serving as the foundational technology for deep learning."
+                ],
+                [
+                    "this paper has a topic on Neural Networks utilizing weighted connections to process and transform input data."
+                ],
+                [
+                    "this paper has a topic on Neural Networks trained via backpropagation and gradient descent algorithms."
+                ],
+                [
+                    "this paper has a topic on Neural Networks applied to perceptual tasks like image and speech recognition."
+                ],
+                [
+                    "this paper has a topic on Neural Networks focusing on activation functions such as Sigmoid, Tanh, or ReLU."
+                ],
+                [
+                    "this paper has a topic on Neural Networks exploring architectures like Multi-Layer Perceptrons (MLP)."
+                ],
+                [
+                    "this paper has a topic on Neural Networks for natural language processing and sequence modeling."
+                ],
+                [
+                    "this paper has a topic on Neural Networks investigating the problem of overfitting and regularization techniques."
+                ],
+                [
+                    "this paper has a topic on Neural Networks analyzing the interpretability of hidden layer representations."
+                ],
+                [
+                    "this paper has a topic on Neural Networks dealing with unsupervised learning tasks using autoencoders."
+                ],
+                [
+                    "this paper has a topic on Neural Networks improving training efficiency through optimization methods like Adam or RMSprop."
+                ],
+                [
+                    "this paper has a topic on Neural Networks applied to medical diagnosis and biological data analysis."
+                ],
+                [
+                    "this paper has a topic on Neural Networks exploring recurrent or convolutional connection patterns."
+                ]
+            ],
+            "Probabilistic Methods": [
+                [
+                    "this paper has a topic on Probabilistic Methods using mathematics of probability to handle uncertainty."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods providing a framework for decision-making with incomplete information."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods including models like Bayesian networks and graphical models."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods utilizing Gaussian processes for regression and classification."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods focused on Markov decision processes and sequential data."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods employing statistical techniques for prediction and inference."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods for modeling complex systems in computer vision and robotics."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods relying on maximum likelihood estimation and posterior distributions."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods using Hidden Markov Models (HMM) for temporal pattern recognition."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods utilizing Naive Bayes classifiers for text categorization."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods exploring variational inference and Expectation-Maximization (EM)."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods for uncertainty quantification in predictive modeling."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods applied to probabilistic latent semantic analysis."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods involving conditional independence assumptions to simplify models."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods for robust learning in the presence of noisy data."
+                ],
+                [
+                    "this paper has a topic on Probabilistic Methods combining prior knowledge with observed evidence via Bayes' theorem."
+                ]
+            ],
+            "Reinforcement Learning": [
+                [
+                    "this paper has a topic on Reinforcement Learning where an agent learns by interacting with an environment."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning utilizing rewards and penalties to guide decision-making."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning aiming to maximize cumulative reward over time."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning exploring the trade-off between exploration and exploitation."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning applied to autonomous systems like robotics and self-driving cars."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning for mastering complex games without explicit supervision."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning algorithms such as Q-learning and SARSA."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning involving policy gradient methods for continuous control."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning modeled formally using Markov Decision Processes (MDP)."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning dealing with the credit assignment problem in delayed rewards."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning focusing on temporal difference learning."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning for resource management and dynamic scheduling."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning utilizing deep neural networks to approximate value functions (Deep RL)."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning investigating model-based versus model-free approaches."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning applied to multi-agent systems and cooperative behaviors."
+                ],
+                [
+                    "this paper has a topic on Reinforcement Learning improving sample efficiency in trial-and-error learning."
+                ]
+            ],
+            "Rule Learning": [
+                [
+                    "this paper has a topic on Rule Learning that involves generating logical rules to predict outputs."
+                ],
+                [
+                    "this paper has a topic on Rule Learning producing \"if-then\" statements that are highly interpretable."
+                ],
+                [
+                    "this paper has a topic on Rule Learning discovering symbolic patterns directly from data."
+                ],
+                [
+                    "this paper has a topic on Rule Learning algorithms focused on transparency in decision-making systems."
+                ],
+                [
+                    "this paper has a topic on Rule Learning applied to domains requiring explanation like medical diagnosis."
+                ],
+                [
+                    "this paper has a topic on Rule Learning including techniques like inductive logic programming (ILP)."
+                ],
+                [
+                    "this paper has a topic on Rule Learning for extracting knowledge representations from datasets."
+                ],
+                [
+                    "this paper has a topic on Rule Learning utilizing sequential covering algorithms to find rules."
+                ],
+                [
+                    "this paper has a topic on Rule Learning dealing with propositional and first-order logic."
+                ],
+                [
+                    "this paper has a topic on Rule Learning for classification tasks based on discrete feature associations."
+                ],
+                [
+                    "this paper has a topic on Rule Learning exploring rule pruning techniques to prevent overfitting."
+                ],
+                [
+                    "this paper has a topic on Rule Learning comparing decision lists and decision trees."
+                ],
+                [
+                    "this paper has a topic on Rule Learning for credit risk prediction and fraud detection."
+                ],
+                [
+                    "this paper has a topic on Rule Learning investigating the trade-off between rule simplicity and accuracy."
+                ],
+                [
+                    "this paper has a topic on Rule Learning combining rule-based systems with fuzzy logic."
+                ],
+                [
+                    "this paper has a topic on Rule Learning evaluating the quality of discovered rules using metrics like support and confidence."
+                ]
+            ],
+            "Theory": [
+                [
+                    "this paper has a topic on Theory dealing with the mathematical foundations of machine learning algorithms."
+                ],
+                [
+                    "this paper has a topic on Theory analyzing the computational complexity and feasibility of learning."
+                ],
+                [
+                    "this paper has a topic on Theory focusing on statistical learning theory and generalization bounds."
+                ],
+                [
+                    "this paper has a topic on Theory investigating the limits of what can be learned (e.g., PAC learning)."
+                ],
+                [
+                    "this paper has a topic on Theory exploring the convergence properties of optimization methods."
+                ],
+                [
+                    "this paper has a topic on Theory regarding information theory and its application to learning systems."
+                ],
+                [
+                    "this paper has a topic on Theory analyzing the bias-variance decomposition in model performance."
+                ],
+                [
+                    "this paper has a topic on Theory addressing the ethical implications and fairness of artificial intelligence."
+                ],
+                [
+                    "this paper has a topic on Theory discussing the potential and definitions of artificial general intelligence."
+                ],
+                [
+                    "this paper has a topic on Theory providing rigorous proofs for the correctness of algorithms."
+                ],
+                [
+                    "this paper has a topic on Theory studying the sample complexity required for successful training."
+                ],
+                [
+                    "this paper has a topic on Theory investigating high-dimensional geometry and manifold learning concepts."
+                ],
+                [
+                    "this paper has a topic on Theory analyzing the stability and robustness of learning algorithms."
+                ],
+                [
+                    "this paper has a topic on Theory focusing on kernel methods and reproducing kernel Hilbert spaces."
+                ],
+                [
+                    "this paper has a topic on Theory bridging the gap between statistical physics and neural network dynamics."
+                ],
+                [
+                    "this paper has a topic on Theory establishing fundamental theorems for approximation capabilities of models."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "citeseer",
+        "description": {
+            "Agents": [
+                [
+                    "good paper of Agents describing autonomous entities that perceive their environment through sensors."
+                ],
+                [
+                    "good paper of Agents focusing on acting upon the environment using actuators to change its state."
+                ],
+                [
+                    "good paper of Agents designed to achieve specific goals or tasks autonomously."
+                ],
+                [
+                    "good paper of Agents exploring multi-agent system coordination and cooperation."
+                ],
+                [
+                    "good paper of Agents investigating negotiation protocols between automated entities."
+                ],
+                [
+                    "good paper of Agents dealing with mobile agents roaming in distributed networks."
+                ],
+                [
+                    "good paper of Agents involving belief-desire-intention (BDI) architectures for decision making."
+                ],
+                [
+                    "good paper of Agents simulating social behaviors and norms in artificial societies."
+                ],
+                [
+                    "good paper of Agents regarding security and trust in agent-to-agent communication."
+                ],
+                [
+                    "good paper of Agents applying reinforcement learning for optimal agent control policies."
+                ],
+                [
+                    "good paper of Agents focusing on interface agents that assist users in software environments."
+                ],
+                [
+                    "good paper of Agents addressing distributed problem solving and task allocation."
+                ],
+                [
+                    "good paper of Agents analyzing game-theoretic strategies in competitive environments."
+                ],
+                [
+                    "good paper of Agents focusing on virtual agents in simulation and gaming."
+                ],
+                [
+                    "good paper of Agents discussing ontology alignment for agent interoperability."
+                ],
+                [
+                    "good paper of Agents implementing reactive architectures for real-time responsiveness."
+                ]
+            ],
+            "Machine Learning": [
+                [
+                    "good paper of Machine Learning creating systems that automatically improve performance on tasks."
+                ],
+                [
+                    "good paper of Machine Learning identifying patterns and insights from vast amounts of data."
+                ],
+                [
+                    "good paper of Machine Learning investigating supervised learning techniques for classification."
+                ],
+                [
+                    "good paper of Machine Learning exploring unsupervised learning for clustering and density estimation."
+                ],
+                [
+                    "good paper of Machine Learning utilizing reinforcement learning to make intelligent decisions."
+                ],
+                [
+                    "good paper of Machine Learning employing deep learning architectures for complex feature extraction."
+                ],
+                [
+                    "good paper of Machine Learning building systems designed to predict future outcomes based on history."
+                ],
+                [
+                    "good paper of Machine Learning dealing with the bias-variance trade-off in predictive models."
+                ],
+                [
+                    "good paper of Machine Learning analyzing support vector machines and kernel methods."
+                ],
+                [
+                    "good paper of Machine Learning focusing on probabilistic graphical models like Bayesian networks."
+                ],
+                [
+                    "good paper of Machine Learning improving model generalization to prevent overfitting."
+                ],
+                [
+                    "good paper of Machine Learning applying ensemble methods such as boosting and bagging."
+                ],
+                [
+                    "good paper of Machine Learning addressing dimensionality reduction via principal component analysis."
+                ],
+                [
+                    "good paper of Machine Learning involving semi-supervised learning with limited labeled data."
+                ],
+                [
+                    "good paper of Machine Learning focusing on neural network optimization and backpropagation."
+                ],
+                [
+                    "good paper of Machine Learning evaluating algorithms using cross-validation techniques."
+                ]
+            ],
+            "Information Retrieval": [
+                [
+                    "good paper of Information Retrieval designing systems to help users find relevant information."
+                ],
+                [
+                    "good paper of Information Retrieval focusing on indexing techniques for large collections of data."
+                ],
+                [
+                    "good paper of Information Retrieval exploring efficient querying algorithms for fast search."
+                ],
+                [
+                    "good paper of Information Retrieval investigating ranking models to prioritize search results."
+                ],
+                [
+                    "good paper of Information Retrieval building systems that efficiently retrieve information based on user queries."
+                ],
+                [
+                    "good paper of Information Retrieval analyzing vector space models for document similarity."
+                ],
+                [
+                    "good paper of Information Retrieval dealing with web crawling and link structure analysis."
+                ],
+                [
+                    "good paper of Information Retrieval applying latent semantic analysis to capture conceptual relationships."
+                ],
+                [
+                    "good paper of Information Retrieval evaluating precision and recall metrics for search engines."
+                ],
+                [
+                    "good paper of Information Retrieval addressing query expansion and relevance feedback mechanisms."
+                ],
+                [
+                    "good paper of Information Retrieval focusing on probabilistic retrieval models like BM25."
+                ],
+                [
+                    "good paper of Information Retrieval exploring cross-language information retrieval challenges."
+                ],
+                [
+                    "good paper of Information Retrieval involving multimedia retrieval for images and videos."
+                ],
+                [
+                    "good paper of Information Retrieval optimizing inverted index structures for storage efficiency."
+                ],
+                [
+                    "good paper of Information Retrieval studying user search behavior and click-through data."
+                ],
+                [
+                    "good paper of Information Retrieval researching personalized search and recommendation integration."
+                ]
+            ],
+            "Database": [
+                [
+                    "good paper of Database investigating how to design and build organized collections of data."
+                ],
+                [
+                    "good paper of Database exploring techniques for efficient data modeling and schema design."
+                ],
+                [
+                    "good paper of Database focusing on query languages such as SQL for data manipulation."
+                ],
+                [
+                    "good paper of Database discussing transaction processing to ensure data consistency (ACID properties)."
+                ],
+                [
+                    "good paper of Database building systems that can store, retrieve, and manipulate data reliably."
+                ],
+                [
+                    "good paper of Database managing concurrent access and updates in multi-user environments."
+                ],
+                [
+                    "good paper of Database dealing with query optimization strategies for faster execution."
+                ],
+                [
+                    "good paper of Database analyzing indexing structures like B-trees and hash indexes."
+                ],
+                [
+                    "good paper of Database focusing on object-oriented and object-relational database systems."
+                ],
+                [
+                    "good paper of Database addressing data integrity constraints and normalization forms."
+                ],
+                [
+                    "good paper of Database investigating distributed databases and data replication."
+                ],
+                [
+                    "good paper of Database involving data warehousing and online analytical processing (OLAP)."
+                ],
+                [
+                    "good paper of Database dealing with semi-structured data management like XML and JSON."
+                ],
+                [
+                    "good paper of Database exploring active database systems with triggers and stored procedures."
+                ],
+                [
+                    "good paper of Database addressing database security, recovery, and backup mechanisms."
+                ],
+                [
+                    "good paper of Database researching temporal and spatial database extensions."
+                ]
+            ],
+            "Human Computer Interaction": [
+                [
+                    "good paper of Human Computer Interaction exploring how people interact with computers and digital technologies."
+                ],
+                [
+                    "good paper of Human Computer Interaction investigating how to design user-friendly interfaces."
+                ],
+                [
+                    "good paper of Human Computer Interaction focusing on improving usability of software systems."
+                ],
+                [
+                    "good paper of Human Computer Interaction enhancing user experience to build intuitive applications."
+                ],
+                [
+                    "good paper of Human Computer Interaction conducting user studies to evaluate interface effectiveness."
+                ],
+                [
+                    "good paper of Human Computer Interaction analyzing cognitive models of human interaction with devices."
+                ],
+                [
+                    "good paper of Human Computer Interaction dealing with graphical user interface (GUI) design principles."
+                ],
+                [
+                    "good paper of Human Computer Interaction addressing accessibility for users with physical disabilities."
+                ],
+                [
+                    "good paper of Human Computer Interaction exploring multimodal interaction including speech and gesture."
+                ],
+                [
+                    "good paper of Human Computer Interaction focusing on computer-supported cooperative work (CSCW)."
+                ],
+                [
+                    "good paper of Human Computer Interaction investigating virtual and augmented reality interfaces."
+                ],
+                [
+                    "good paper of Human Computer Interaction involving ubiquitous computing and context-aware interaction."
+                ],
+                [
+                    "good paper of Human Computer Interaction studying information visualization to present complex data."
+                ],
+                [
+                    "good paper of Human Computer Interaction applying user-centered design methodologies."
+                ],
+                [
+                    "good paper of Human Computer Interaction addressing privacy and trust issues in user interface design."
+                ],
+                [
+                    "good paper of Human Computer Interaction researching haptic feedback and tangible user interfaces."
+                ]
+            ],
+            "Artificial Intelligence": [
+                [
+                    "good paper of Artificial Intelligence investigating how to create intelligent systems performing human-like tasks."
+                ],
+                [
+                    "good paper of Artificial Intelligence exploring knowledge representation and reasoning logics."
+                ],
+                [
+                    "good paper of Artificial Intelligence focusing on automated planning and scheduling algorithms."
+                ],
+                [
+                    "good paper of Artificial Intelligence utilizing natural language processing to interact with humans."
+                ],
+                [
+                    "good paper of Artificial Intelligence building systems that can solve complex problems and adapt to new environments."
+                ],
+                [
+                    "good paper of Artificial Intelligence investigating heuristic search methods like A* and genetic algorithms."
+                ],
+                [
+                    "good paper of Artificial Intelligence dealing with expert systems and rule-based inference engines."
+                ],
+                [
+                    "good paper of Artificial Intelligence analyzing constraint satisfaction problems."
+                ],
+                [
+                    "good paper of Artificial Intelligence focusing on computer vision for scene understanding and perception."
+                ],
+                [
+                    "good paper of Artificial Intelligence exploring cognitive architectures for general intelligence."
+                ],
+                [
+                    "good paper of Artificial Intelligence addressing ethical considerations in autonomous decision-making."
+                ],
+                [
+                    "good paper of Artificial Intelligence involving robotics and path planning in dynamic environments."
+                ],
+                [
+                    "good paper of Artificial Intelligence studying game theory and strategic interactions."
+                ],
+                [
+                    "good paper of Artificial Intelligence researching symbolic AI versus connectionist approaches."
+                ],
+                [
+                    "good paper of Artificial Intelligence implementing ontology engineering for semantic understanding."
+                ],
+                [
+                    "good paper of Artificial Intelligence focusing on pattern recognition and predictive modeling tasks."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "wikics",
+        "description": {
+            "Computational linguistics": [
+                [
+                    "it belongs to Computational linguistics research area focusing on the intersection of linguistics and computer science."
+                ],
+                [
+                    "it belongs to Computational linguistics research area developing algorithms to model natural language."
+                ],
+                [
+                    "it belongs to Computational linguistics research area involving statistical methods for speech recognition."
+                ],
+                [
+                    "it belongs to Computational linguistics research area applying deep learning to machine translation tasks."
+                ],
+                [
+                    "it belongs to Computational linguistics research area dealing with sentiment analysis and opinion mining."
+                ],
+                [
+                    "it belongs to Computational linguistics research area focused on improving human-computer interaction via chatbots."
+                ],
+                [
+                    "it belongs to Computational linguistics research area exploring syntax parsing and semantic understanding."
+                ],
+                [
+                    "it belongs to Computational linguistics research area utilizing large language models for text generation."
+                ],
+                [
+                    "it belongs to Computational linguistics research area investigating morphological analysis of languages."
+                ],
+                [
+                    "it belongs to Computational linguistics research area addressing the challenges of ambiguity in natural language."
+                ],
+                [
+                    "it belongs to Computational linguistics research area working on automated text summarization techniques."
+                ],
+                [
+                    "it belongs to Computational linguistics research area aiming to enable computers to process human languages."
+                ],
+                [
+                    "it belongs to Computational linguistics research area studying computational phonology and phonetics."
+                ],
+                [
+                    "it belongs to Computational linguistics research area applying natural language processing to information extraction."
+                ],
+                [
+                    "it belongs to Computational linguistics research area analyzing discourse structures and pragmatics."
+                ],
+                [
+                    "it belongs to Computational linguistics research area developing question-answering systems."
+                ]
+            ],
+            "Databases": [
+                [
+                    "it belongs to Databases research area designed to store and manage information efficiently."
+                ],
+                [
+                    "it belongs to Databases research area enabling structured querying through languages like SQL."
+                ],
+                [
+                    "it belongs to Databases research area categorized into relational and non-relational systems."
+                ],
+                [
+                    "it belongs to Databases research area focusing on transaction management and ACID properties."
+                ],
+                [
+                    "it belongs to Databases research area investigating indexing techniques like B-trees for fast retrieval."
+                ],
+                [
+                    "it belongs to Databases research area dealing with data normalization and schema design."
+                ],
+                [
+                    "it belongs to Databases research area exploring NoSQL solutions like MongoDB and Cassandra."
+                ],
+                [
+                    "it belongs to Databases research area optimizing query execution plans for performance."
+                ],
+                [
+                    "it belongs to Databases research area facilitating data-driven decision-making in business."
+                ],
+                [
+                    "it belongs to Databases research area managing concurrency control in multi-user environments."
+                ],
+                [
+                    "it belongs to Databases research area studying distributed database consistency models."
+                ],
+                [
+                    "it belongs to Databases research area addressing data warehousing and OLAP operations."
+                ],
+                [
+                    "it belongs to Databases research area involving database recovery and backup mechanisms."
+                ],
+                [
+                    "it belongs to Databases research area researching graph databases and key-value stores."
+                ],
+                [
+                    "it belongs to Databases research area focusing on data integrity and security within storage."
+                ],
+                [
+                    "it belongs to Databases research area dealing with query optimization strategies."
+                ]
+            ],
+            "Operating systems": [
+                [
+                    "it belongs to Operating systems research area managing computer hardware and software resources."
+                ],
+                [
+                    "it belongs to Operating systems research area facilitating interactions between applications and hardware."
+                ],
+                [
+                    "it belongs to Operating systems research area dealing with process scheduling and management."
+                ],
+                [
+                    "it belongs to Operating systems research area handling memory allocation and virtual memory."
+                ],
+                [
+                    "it belongs to Operating systems research area providing user interfaces like CLI and GUI."
+                ],
+                [
+                    "it belongs to Operating systems research area controlling input/output devices and drivers."
+                ],
+                [
+                    "it belongs to Operating systems research area enabling multitasking and time-sharing."
+                ],
+                [
+                    "it belongs to Operating systems research area ensuring system stability and resource allocation."
+                ],
+                [
+                    "it belongs to Operating systems research area exploring kernel design such as monolithic vs microkernels."
+                ],
+                [
+                    "it belongs to Operating systems research area managing inter-process communication (IPC)."
+                ],
+                [
+                    "it belongs to Operating systems research area addressing deadlock detection and prevention."
+                ],
+                [
+                    "it belongs to Operating systems research area studying real-time operating systems constraints."
+                ],
+                [
+                    "it belongs to Operating systems research area involving boot loading and system initialization."
+                ],
+                [
+                    "it belongs to Operating systems research area optimizing system performance and throughput."
+                ],
+                [
+                    "it belongs to Operating systems research area handling interrupts and exception processing."
+                ],
+                [
+                    "it belongs to Operating systems research area implementing synchronization primitives like semaphores."
+                ]
+            ],
+            "Computer architecture": [
+                [
+                    "it belongs to Computer architecture research area encompassing the structure of hardware components."
+                ],
+                [
+                    "it belongs to Computer architecture research area focusing on Central Processing Unit (CPU) design."
+                ],
+                [
+                    "it belongs to Computer architecture research area organizing memory hierarchy including caches and RAM."
+                ],
+                [
+                    "it belongs to Computer architecture research area defining instruction set architectures (ISA)."
+                ],
+                [
+                    "it belongs to Computer architecture research area exploring parallelism through pipelining and superscalar design."
+                ],
+                [
+                    "it belongs to Computer architecture research area optimizing input/output system interactions."
+                ],
+                [
+                    "it belongs to Computer architecture research area enhancing energy efficiency in computing devices."
+                ],
+                [
+                    "it belongs to Computer architecture research area investigating microarchitecture implementation details."
+                ],
+                [
+                    "it belongs to Computer architecture research area dealing with branch prediction and speculative execution."
+                ],
+                [
+                    "it belongs to Computer architecture research area studying multi-core and many-core processor designs."
+                ],
+                [
+                    "it belongs to Computer architecture research area addressing cache coherence in multiprocessor systems."
+                ],
+                [
+                    "it belongs to Computer architecture research area developing hardware accelerators like GPUs and FPGAs."
+                ],
+                [
+                    "it belongs to Computer architecture research area analyzing bus architectures and interconnects."
+                ],
+                [
+                    "it belongs to Computer architecture research area focusing on Von Neumann vs Harvard architectures."
+                ],
+                [
+                    "it belongs to Computer architecture research area exploring quantum computing hardware structures."
+                ],
+                [
+                    "it belongs to Computer architecture research area dealing with hardware virtualization support."
+                ]
+            ],
+            "Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits": [
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area ensuring confidentiality, integrity, and availability."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area safeguarding networks from unauthorized access."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area regulating resource usage via access control lists."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area analyzing vulnerabilities and security exploits."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area focusing on computational trust models."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area protecting sensitive data from breaches."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area implementing cryptographic protocols."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area studying malware detection and prevention."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area addressing buffer overflow and injection attacks."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area developing intrusion detection systems."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area ensuring secure authentication and authorization."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area investigating denial-of-service (DoS) mitigation."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area exploring public key infrastructure (PKI)."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area focusing on network firewalls and VPNs."
+                ],
+                [
+                    "it belongs to Computer security, Computer network security, Access control, Data security, Computational trust, Computer security exploits research area dealing with ethical hacking and penetration testing."
+                ]
+            ],
+            "Internet protocols": [
+                [
+                    "it belongs to Internet protocols research area governing data communication rules over the internet."
+                ],
+                [
+                    "it belongs to Internet protocols research area ensuring reliable transmission via TCP."
+                ],
+                [
+                    "it belongs to Internet protocols research area handling addressing and routing through IP."
+                ],
+                [
+                    "it belongs to Internet protocols research area facilitating web traffic with HTTP and HTTPS."
+                ],
+                [
+                    "it belongs to Internet protocols research area managing file transfers using FTP."
+                ],
+                [
+                    "it belongs to Internet protocols research area defining standards for device interoperability."
+                ],
+                [
+                    "it belongs to Internet protocols research area exploring the OSI model layers."
+                ],
+                [
+                    "it belongs to Internet protocols research area dealing with domain name resolution (DNS)."
+                ],
+                [
+                    "it belongs to Internet protocols research area implementing email transmission protocols like SMTP."
+                ],
+                [
+                    "it belongs to Internet protocols research area optimizing network congestion control mechanisms."
+                ],
+                [
+                    "it belongs to Internet protocols research area studying transition from IPv4 to IPv6."
+                ],
+                [
+                    "it belongs to Internet protocols research area securing communications via TLS/SSL."
+                ],
+                [
+                    "it belongs to Internet protocols research area addressing stateless vs stateful protocol designs."
+                ],
+                [
+                    "it belongs to Internet protocols research area focusing on real-time data streaming (RTP)."
+                ],
+                [
+                    "it belongs to Internet protocols research area investigating routing protocols like BGP and OSPF."
+                ],
+                [
+                    "it belongs to Internet protocols research area enabling dynamic host configuration (DHCP)."
+                ]
+            ],
+            "Computer file systems": [
+                [
+                    "it belongs to Computer file systems research area managing how data is stored on disks."
+                ],
+                [
+                    "it belongs to Computer file systems research area organizing files into hierarchical directories."
+                ],
+                [
+                    "it belongs to Computer file systems research area handling file creation, deletion, and access."
+                ],
+                [
+                    "it belongs to Computer file systems research area defining metadata structures like inodes."
+                ],
+                [
+                    "it belongs to Computer file systems research area distinguishing between NTFS, ext4, and HFS+."
+                ],
+                [
+                    "it belongs to Computer file systems research area managing read/write permissions and security."
+                ],
+                [
+                    "it belongs to Computer file systems research area implementing journaling for data reliability."
+                ],
+                [
+                    "it belongs to Computer file systems research area dealing with fragmentation and defragmentation."
+                ],
+                [
+                    "it belongs to Computer file systems research area optimizing storage space allocation."
+                ],
+                [
+                    "it belongs to Computer file systems research area facilitating data recovery after crashes."
+                ],
+                [
+                    "it belongs to Computer file systems research area exploring distributed file systems like NFS."
+                ],
+                [
+                    "it belongs to Computer file systems research area addressing flash memory file system specifics."
+                ],
+                [
+                    "it belongs to Computer file systems research area focusing on file system mounting and unmounting."
+                ],
+                [
+                    "it belongs to Computer file systems research area investigating copy-on-write mechanisms."
+                ],
+                [
+                    "it belongs to Computer file systems research area ensuring compatibility across different platforms."
+                ],
+                [
+                    "it belongs to Computer file systems research area handling large file support and limits."
+                ]
+            ],
+            "Distributed computing architecture": [
+                [
+                    "it belongs to Distributed computing architecture research area involving interconnected computers working collaboratively."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area enabling parallel processing of data."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area enhancing system scalability and performance."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area facilitating resource sharing across machines."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area exploring cloud computing paradigms."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area dealing with client-server and peer-to-peer models."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area ensuring fault tolerance and redundancy."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area managing consensus algorithms like Paxos or Raft."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area focusing on grid computing for scientific research."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area addressing distributed data storage."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area investigating latency and network partitioning."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area using message passing interfaces (MPI)."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area developing microservices architectures."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area handling remote procedure calls (RPC)."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area synchronizing clocks and events in distributed systems."
+                ],
+                [
+                    "it belongs to Distributed computing architecture research area exploring edge and fog computing."
+                ]
+            ],
+            "Web technology, Web software, Web services": [
+                [
+                    "it belongs to Web technology, Web software, Web services research area facilitating the creation of web applications."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area involving server-side software like Apache or Nginx."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area enabling communication via XML and JSON."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area utilizing protocols like SOAP and REST."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area underpinning modern e-commerce platforms."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area exploring content management systems (CMS)."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area focusing on frontend technologies like HTML, CSS, and JavaScript."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area dealing with web API design and integration."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area addressing web security standards like OAuth."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area investigating service-oriented architecture (SOA)."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area managing cookies and sessions."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area developing progressive web apps (PWA)."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area optimizing web performance and caching."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area exploring semantic web technologies."
+                ],
+                [
+                    "it belongs to Web technology, Web software, Web services research area supporting dynamic web page generation."
+                ]
+            ],
+            "Programming language topics, Programming language theory, Programming language concepts, Programming language classification": [
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area focusing on syntax and semantics."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area investigating type systems and type inference."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area comparing functional and object-oriented paradigms."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area exploring compiler construction and optimization."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area dealing with abstraction and encapsulation."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area defining formal grammars for languages."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area studying concurrency models in languages."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area categorizing languages based on application domains."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area addressing memory management like garbage collection."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area investigating logic programming."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area exploring scope and binding rules."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area analyzing static versus dynamic typing."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area developing domain-specific languages (DSLs)."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area focusing on lambda calculus foundations."
+                ],
+                [
+                    "it belongs to Programming language topics, Programming language theory, Programming language concepts, Programming language classification research area improving code readability and maintainability."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "instagram",
+        "description": {
+            "Normal Users": [
+                [
+                    "Normal Users who typically share personal moments and engage with friends and family."
+                ],
+                [
+                    "Normal Users focusing on social connections and self-expression through photos and stories."
+                ],
+                [
+                    "Normal Users whose primary goal is to enjoy and explore content that reflects their interests and lifestyle."
+                ],
+                [
+                    "Normal Users posting selfies, pet photos, and travel memories to update their close circle."
+                ],
+                [
+                    "Normal Users interacting with content organically by liking and commenting on friends' posts."
+                ],
+                [
+                    "Normal Users maintaining a follower-to-following ratio that is often balanced or skewed towards following others."
+                ],
+                [
+                    "Normal Users using the platform primarily for entertainment and keeping in touch with acquaintances."
+                ],
+                [
+                    "Normal Users sharing spontaneous and less polished content compared to professional accounts."
+                ],
+                [
+                    "Normal Users tagging friends in memes and relatable content for fun."
+                ],
+                [
+                    "Normal Users whose biography sections often contain personal quotes, emojis, or hobbies rather than business contacts."
+                ],
+                [
+                    "Normal Users utilizing private account settings to control who sees their content."
+                ],
+                [
+                    "Normal Users seeking inspiration for personal activities like cooking, fitness, or fashion."
+                ],
+                [
+                    "Normal Users participating in viral challenges or trends for social participation rather than exposure."
+                ],
+                [
+                    "Normal Users documenting daily life events without a strategic profit motive."
+                ],
+                [
+                    "Normal Users following celebrities, influencers, and brands that align with their personal tastes."
+                ],
+                [
+                    "Normal Users creating highlight reels to preserve personal memories and milestones."
+                ],
+                [
+                    "Normal Users valuing authenticity and personal interaction over engagement metrics."
+                ],
+                [
+                    "Normal Users using stories to share ephemeral, behind-the-scenes glimpses of their day."
+                ]
+            ],
+            "Commercial Users": [
+                [
+                    "Commercial Users who leverage the platform to promote products or services."
+                ],
+                [
+                    "Commercial Users utilizing targeted advertising and engaging content to reach potential customers."
+                ],
+                [
+                    "Commercial Users whose focus is on brand growth and maximizing customer interaction."
+                ],
+                [
+                    "Commercial Users employing analytics to refine strategies and enhance global reach."
+                ],
+                [
+                    "Commercial Users designing content with specific call-to-actions like \"Link in Bio\" or \"Shop Now\"."
+                ],
+                [
+                    "Commercial Users maintaining a highly curated and visually cohesive feed to establish brand identity."
+                ],
+                [
+                    "Commercial Users collaborating with influencers and other brands for cross-promotion."
+                ],
+                [
+                    "Commercial Users using professional photography and graphic design tools to create high-quality assets."
+                ],
+                [
+                    "Commercial Users running paid campaigns and sponsored posts to target specific demographics."
+                ],
+                [
+                    "Commercial Users analyzing engagement metrics such as reach, impressions, and click-through rates."
+                ],
+                [
+                    "Commercial Users interacting with followers primarily to provide customer support or build brand loyalty."
+                ],
+                [
+                    "Commercial Users utilizing shopping tags and product catalogs to facilitate direct sales."
+                ],
+                [
+                    "Commercial Users posting consistently at optimal times to maximize algorithmic visibility."
+                ],
+                [
+                    "Commercial Users whose profiles typically include contact buttons for email, phone, or physical directions."
+                ],
+                [
+                    "Commercial Users hosting contests and giveaways to rapidly increase follower count and engagement."
+                ],
+                [
+                    "Commercial Users treating their profile as a digital storefront or professional portfolio."
+                ],
+                [
+                    "Commercial Users focusing on converting passive followers into paying clients or leads."
+                ],
+                [
+                    "Commercial Users managing online reputation through strategic community management."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "photo",
+        "description": {
+            "Video Surveillance": [
+                [
+                    "this product belongs to Video Surveillance which enhances security and monitoring with advanced systems."
+                ],
+                [
+                    "this product belongs to Video Surveillance featuring IP cameras for remote viewing and safety."
+                ],
+                [
+                    "this product belongs to Video Surveillance including complete security camera systems for home and business."
+                ],
+                [
+                    "this product belongs to Video Surveillance utilizing video recorders like DVRs and NVRs for data storage."
+                ],
+                [
+                    "this product belongs to Video Surveillance providing monitoring software solutions for peace of mind."
+                ],
+                [
+                    "this product belongs to Video Surveillance offering visual protection against theft and intrusion."
+                ],
+                [
+                    "this product belongs to Video Surveillance equipped with motion detection and night vision capabilities."
+                ],
+                [
+                    "this product belongs to Video Surveillance designed for outdoor use with weatherproof housing."
+                ],
+                [
+                    "this product belongs to Video Surveillance supporting wireless connectivity for flexible installation."
+                ],
+                [
+                    "this product belongs to Video Surveillance enabling real-time alerts and mobile app integration."
+                ],
+                [
+                    "this product belongs to Video Surveillance focusing on high-definition footage for clear identification."
+                ],
+                [
+                    "this product belongs to Video Surveillance utilizing cloud storage for backup of security footage."
+                ],
+                [
+                    "this product belongs to Video Surveillance comprising dome, bullet, and PTZ (pan-tilt-zoom) camera types."
+                ],
+                [
+                    "this product belongs to Video Surveillance used for continuous loop recording and surveillance."
+                ],
+                [
+                    "this product belongs to Video Surveillance serving as a deterrent to potential criminal activity."
+                ],
+                [
+                    "this product belongs to Video Surveillance ensuring 24/7 observation of premises."
+                ]
+            ],
+            "Accessories": [
+                [
+                    "this product belongs to Accessories which enhance your photography experience with a vast array of add-ons."
+                ],
+                [
+                    "this product belongs to Accessories including high-speed memory cards for data storage."
+                ],
+                [
+                    "this product belongs to Accessories providing spare batteries to ensure power for long shoots."
+                ],
+                [
+                    "this product belongs to Accessories featuring camera grips for better ergonomics and stability."
+                ],
+                [
+                    "this product belongs to Accessories offering remote controls for shutter release and timelapse."
+                ],
+                [
+                    "this product belongs to Accessories ensuring you are equipped for any shooting scenario."
+                ],
+                [
+                    "this product belongs to Accessories containing lens cleaning kits and microfiber cloths."
+                ],
+                [
+                    "this product belongs to Accessories such as comfortable neck and wrist straps for carrying gear."
+                ],
+                [
+                    "this product belongs to Accessories including screen protectors for camera displays."
+                ],
+                [
+                    "this product belongs to Accessories offering cables and connectivity solutions for data transfer."
+                ],
+                [
+                    "this product belongs to Accessories featuring lens caps and body caps for protection."
+                ],
+                [
+                    "this product belongs to Accessories providing battery chargers and power adapters."
+                ],
+                [
+                    "this product belongs to Accessories including specialized filters like UV or CPL for lens protection."
+                ],
+                [
+                    "this product belongs to Accessories designed to maintain and extend the life of your equipment."
+                ],
+                [
+                    "this product belongs to Accessories offering hot shoe covers and viewfinder eyecups."
+                ],
+                [
+                    "this product belongs to Accessories encompassing essential tools for every photographer's kit."
+                ]
+            ],
+            "Binoculars & Scopes": [
+                [
+                    "this product belongs to Binoculars & Scopes which bring distant subjects into focus with high quality."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes serving as optical instruments perfect for birdwatching."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes designed for detailed nature observation and wildlife tracking."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes utilized for stargazing and astronomical viewing."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes essential for outdoor adventures like hiking and hunting."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes featuring high magnification and objective lens diameter."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes utilizing prisms to correct the orientation of the view."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes offering spotting scopes for terrestrial viewing at long range."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes including telescopes for deep sky observation."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes providing rugged and waterproof construction for field use."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes enhancing visual reach with precision glass optics."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes allowing for clear observation of sports and events."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes featuring coated lenses to reduce glare and improve clarity."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes including compact models for portability during travel."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes offering monoculars for lightweight distance viewing."
+                ],
+                [
+                    "this product belongs to Binoculars & Scopes designed to gather light effectively in low-light conditions."
+                ]
+            ],
+            "Video": [
+                [
+                    "this product belongs to Video which elevates your videography skills with professional equipment."
+                ],
+                [
+                    "this product belongs to Video comprising high-quality camcorders for recording events."
+                ],
+                [
+                    "this product belongs to Video featuring action cameras for capturing fast-paced sports and activities."
+                ],
+                [
+                    "this product belongs to Video including gimbals and stabilizers for smooth, cinematic footage."
+                ],
+                [
+                    "this product belongs to Video offering drones for capturing stunning aerial perspectives."
+                ],
+                [
+                    "this product belongs to Video empowering creators with editing software for post-production."
+                ],
+                [
+                    "this product belongs to Video tools designed to create stunning visual content and movies."
+                ],
+                [
+                    "this product belongs to Video supporting 4K and high-framerate recording capabilities."
+                ],
+                [
+                    "this product belongs to Video featuring cinema cameras for professional filmmaking."
+                ],
+                [
+                    "this product belongs to Video including wearable cameras for first-person point of view."
+                ],
+                [
+                    "this product belongs to Video utilizing specialized microphones for high-quality audio capture."
+                ],
+                [
+                    "this product belongs to Video designed for vlogging and content creation on social media."
+                ],
+                [
+                    "this product belongs to Video offering video monitors and recorders for on-set visualization."
+                ],
+                [
+                    "this product belongs to Video accessories like video tripods with fluid heads."
+                ],
+                [
+                    "this product belongs to Video encompassing equipment for broadcasting and streaming."
+                ],
+                [
+                    "this product belongs to Video focusing on continuous autofocus and video-specific features."
+                ]
+            ],
+            "Lighting & Studio": [
+                [
+                    "this product belongs to Lighting & Studio which takes photography to the next level with professional illumination."
+                ],
+                [
+                    "this product belongs to Lighting & Studio exploring continuous lighting for video and digital photography."
+                ],
+                [
+                    "this product belongs to Lighting & Studio featuring strobes and monolights for powerful bursts of light."
+                ],
+                [
+                    "this product belongs to Lighting & Studio including softboxes to diffuse light and reduce harsh shadows."
+                ],
+                [
+                    "this product belongs to Lighting & Studio offering reflectors to bounce fill light onto subjects."
+                ],
+                [
+                    "this product belongs to Lighting & Studio utilizing backdrops for creating clean and professional backgrounds."
+                ],
+                [
+                    "this product belongs to Lighting & Studio designed for achieving perfect illumination and creative effects."
+                ],
+                [
+                    "this product belongs to Lighting & Studio comprising light stands and mounting hardware."
+                ],
+                [
+                    "this product belongs to Lighting & Studio featuring ring lights for portraits and beauty shots."
+                ],
+                [
+                    "this product belongs to Lighting & Studio using LED panels for adjustable color temperature and brightness."
+                ],
+                [
+                    "this product belongs to Lighting & Studio including umbrellas for broad light coverage."
+                ],
+                [
+                    "this product belongs to Lighting & Studio offering light meters for precise exposure measurement."
+                ],
+                [
+                    "this product belongs to Lighting & Studio utilizing green screens for chroma key compositing."
+                ],
+                [
+                    "this product belongs to Lighting & Studio designed for setting up a controlled photo studio environment."
+                ],
+                [
+                    "this product belongs to Lighting & Studio focusing on manipulating light quality and direction."
+                ],
+                [
+                    "this product belongs to Lighting & Studio essential for product photography and professional portraiture."
+                ]
+            ],
+            "Bags & Cases": [
+                [
+                    "this product belongs to Bags & Cases which protect your valuable photography equipment."
+                ],
+                [
+                    "this product belongs to Bags & Cases offering durable and stylish backpacks for hiking and travel."
+                ],
+                [
+                    "this product belongs to Bags & Cases featuring messenger bags for quick access and urban shooting."
+                ],
+                [
+                    "this product belongs to Bags & Cases including roller cases for transporting heavy studio gear."
+                ],
+                [
+                    "this product belongs to Bags & Cases providing protective sleeves to prevent scratches on lenses."
+                ],
+                [
+                    "this product belongs to Bags & Cases designed to keep your gear safe, padded, and organized."
+                ],
+                [
+                    "this product belongs to Bags & Cases using customizable dividers to fit specific camera bodies and lenses."
+                ],
+                [
+                    "this product belongs to Bags & Cases featuring waterproof covers for weather protection."
+                ],
+                [
+                    "this product belongs to Bags & Cases offering hard shell cases for shockproof transport."
+                ],
+                [
+                    "this product belongs to Bags & Cases including holster bags for carrying a single camera setup."
+                ],
+                [
+                    "this product belongs to Bags & Cases designed with compartments for laptops and accessories."
+                ],
+                [
+                    "this product belongs to Bags & Cases ensuring equipment security during transit."
+                ],
+                [
+                    "this product belongs to Bags & Cases offering sling bags for lightweight and mobile photographers."
+                ],
+                [
+                    "this product belongs to Bags & Cases featuring specialized pouches for memory cards and filters."
+                ],
+                [
+                    "this product belongs to Bags & Cases essential for organizing a photographer's mobile kit."
+                ],
+                [
+                    "this product belongs to Bags & Cases utilizing rugged materials like nylon and canvas."
+                ]
+            ],
+            "Tripods & Monopods": [
+                [
+                    "this product belongs to Tripods & Monopods which achieve steady and blur-free shots."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods offering sturdy support for long exposure photography."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods essential for providing stability and versatility in shooting."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods enabling you to capture sharp images and smooth video footage."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods featuring ball heads and pan-tilt heads for precise framing."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods constructed from materials like carbon fiber and aluminum."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods including flexible tripods for mounting on uneven surfaces."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods offering monopods for mobility and weight support."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods utilizing quick-release plates for fast camera attachment."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods designed for travel with compact folding mechanisms."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods essential for macro photography and low-light landscapes."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods featuring adjustable leg angles and center columns."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods including gimbal heads for handling heavy telephoto lenses."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods providing a stable platform for time-lapse photography."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods reducing camera shake during handheld shooting."
+                ],
+                [
+                    "this product belongs to Tripods & Monopods serving as a fundamental tool for composition control."
+                ]
+            ],
+            "Flashes": [
+                [
+                    "this product belongs to Flashes which illuminate your subjects with precision and control."
+                ],
+                [
+                    "this product belongs to Flashes utilizing high-performance lighting to freeze motion."
+                ],
+                [
+                    "this product belongs to Flashes ranging from compact on-camera speedlights to powerful units."
+                ],
+                [
+                    "this product belongs to Flashes including studio strobes for professional lighting setups."
+                ],
+                [
+                    "this product belongs to Flashes serving as lighting solutions that enhance photography in any environment."
+                ],
+                [
+                    "this product belongs to Flashes utilizing TTL (Through The Lens) metering for automatic exposure."
+                ],
+                [
+                    "this product belongs to Flashes featuring wireless triggering for off-camera lighting configurations."
+                ],
+                [
+                    "this product belongs to Flashes designed to fill in shadows during bright daylight shooting."
+                ],
+                [
+                    "this product belongs to Flashes offering adjustable power output for manual control."
+                ],
+                [
+                    "this product belongs to Flashes essential for event photography and low-light indoor scenes."
+                ],
+                [
+                    "this product belongs to Flashes featuring rotating heads to bounce light off ceilings and walls."
+                ],
+                [
+                    "this product belongs to Flashes including ring flashes for macro and medical photography."
+                ],
+                [
+                    "this product belongs to Flashes providing high-speed sync capabilities."
+                ],
+                [
+                    "this product belongs to Flashes compatible with various hot-shoe interfaces."
+                ],
+                [
+                    "this product belongs to Flashes utilizing diffusers to soften the output light."
+                ],
+                [
+                    "this product belongs to Flashes acting as a portable source of artificial light."
+                ]
+            ],
+            "Digital Cameras": [
+                [
+                    "this product belongs to Digital Cameras which upgrade your photography game with advanced technology."
+                ],
+                [
+                    "this product belongs to Digital Cameras exploring a diverse selection of DSLRs with optical viewfinders."
+                ],
+                [
+                    "this product belongs to Digital Cameras featuring mirrorless cameras for compact size and electronic viewfinders."
+                ],
+                [
+                    "this product belongs to Digital Cameras including point-and-shoots for ease of use and portability."
+                ],
+                [
+                    "this product belongs to Digital Cameras offering camera bundles to start capturing precious moments immediately."
+                ],
+                [
+                    "this product belongs to Digital Cameras designed to capture images with stunning clarity and resolution."
+                ],
+                [
+                    "this product belongs to Digital Cameras utilizing large sensors like Full-Frame and APS-C."
+                ],
+                [
+                    "this product belongs to Digital Cameras supporting interchangeable lenses for creative flexibility."
+                ],
+                [
+                    "this product belongs to Digital Cameras featuring advanced autofocus systems for tracking subjects."
+                ],
+                [
+                    "this product belongs to Digital Cameras offering high ISO performance for low-light shooting."
+                ],
+                [
+                    "this product belongs to Digital Cameras allowing for RAW image capture and extensive post-processing."
+                ],
+                [
+                    "this product belongs to Digital Cameras designed for both amateur enthusiasts and professional photographers."
+                ],
+                [
+                    "this product belongs to Digital Cameras featuring robust weather-sealed bodies."
+                ],
+                [
+                    "this product belongs to Digital Cameras utilizing image stabilization within the body (IBIS)."
+                ],
+                [
+                    "this product belongs to Digital Cameras focusing on burst shooting speeds for action photography."
+                ],
+                [
+                    "this product belongs to Digital Cameras bridging the gap between convenience and image quality."
+                ]
+            ],
+            "Film Photography": [
+                [
+                    "this product belongs to Film Photography which rediscovers the art of traditional analog imaging."
+                ],
+                [
+                    "this product belongs to Film Photography exploring a wide range of vintage and modern film cameras."
+                ],
+                [
+                    "this product belongs to Film Photography utilizing various film stocks like 35mm and 120 medium format."
+                ],
+                [
+                    "this product belongs to Film Photography including darkroom equipment for developing and printing."
+                ],
+                [
+                    "this product belongs to Film Photography accessories essential for capturing timeless images."
+                ],
+                [
+                    "this product belongs to Film Photography focused on achieving a vintage aesthetic and grain structure."
+                ],
+                [
+                    "this product belongs to Film Photography featuring instant cameras like Polaroids for immediate physical prints."
+                ],
+                [
+                    "this product belongs to Film Photography involving chemical processes to develop negatives."
+                ],
+                [
+                    "this product belongs to Film Photography celebrating the mechanical nature of classic cameras."
+                ],
+                [
+                    "this product belongs to Film Photography utilizing light meters for manual exposure calculation."
+                ],
+                [
+                    "this product belongs to Film Photography dealing with color negative, slide, and black and white films."
+                ],
+                [
+                    "this product belongs to Film Photography encouraging a slower and more deliberate approach to shooting."
+                ],
+                [
+                    "this product belongs to Film Photography including film scanners for digitizing analog images."
+                ],
+                [
+                    "this product belongs to Film Photography maintaining the legacy of silver halide photography."
+                ],
+                [
+                    "this product belongs to Film Photography appealing to collectors and artistic photographers."
+                ],
+                [
+                    "this product belongs to Film Photography involving reloadable and disposable camera options."
+                ]
+            ],
+            "Lenses": [
+                [
+                    "this product belongs to Lenses which expand your creative possibilities with high-quality optics."
+                ],
+                [
+                    "this product belongs to Lenses offering a diverse range from wide-angle for landscapes to telephoto for wildlife."
+                ],
+                [
+                    "this product belongs to Lenses including prime lenses known for sharpness and wide apertures."
+                ],
+                [
+                    "this product belongs to Lenses featuring zoom lenses for versatility in framing subjects."
+                ],
+                [
+                    "this product belongs to Lenses providing precision for capturing breathtaking images with detail."
+                ],
+                [
+                    "this product belongs to Lenses designed with large apertures for low light and background blur (bokeh)."
+                ],
+                [
+                    "this product belongs to Lenses featuring macro capabilities for extreme close-up photography."
+                ],
+                [
+                    "this product belongs to Lenses utilizing optical image stabilization to reduce shake."
+                ],
+                [
+                    "this product belongs to Lenses constructed with specialized glass elements to minimize aberrations."
+                ],
+                [
+                    "this product belongs to Lenses compatible with specific camera mounts and sensor sizes."
+                ],
+                [
+                    "this product belongs to Lenses essential for controlling field of view and perspective."
+                ],
+                [
+                    "this product belongs to Lenses including fisheye lenses for ultra-wide creative distortion."
+                ],
+                [
+                    "this product belongs to Lenses featuring distinct focal lengths like 35mm, 50mm, and 85mm."
+                ],
+                [
+                    "this product belongs to Lenses employing autofocus motors for fast and silent focusing."
+                ],
+                [
+                    "this product belongs to Lenses serving as the most critical factor in image quality."
+                ],
+                [
+                    "this product belongs to Lenses including teleconverters to extend focal reach."
+                ]
+            ],
+            "Underwater Photography": [
+                [
+                    "this product belongs to Underwater Photography which dives into the captivating world beneath the surface."
+                ],
+                [
+                    "this product belongs to Underwater Photography discovering specialized waterproof cameras for diving."
+                ],
+                [
+                    "this product belongs to Underwater Photography featuring housings to protect standard cameras at depth."
+                ],
+                [
+                    "this product belongs to Underwater Photography utilizing lenses designed to correct underwater refraction."
+                ],
+                [
+                    "this product belongs to Underwater Photography accessories designed to withstand the aquatic environment."
+                ],
+                [
+                    "this product belongs to Underwater Photography enabling the capture of stunning marine life and coral reefs."
+                ],
+                [
+                    "this product belongs to Underwater Photography including underwater strobes to restore color absorbed by water."
+                ],
+                [
+                    "this product belongs to Underwater Photography involving floating straps and buoyancy arms."
+                ],
+                [
+                    "this product belongs to Underwater Photography utilizing red filters to correct color balance in blue water."
+                ],
+                [
+                    "this product belongs to Underwater Photography suitable for snorkeling, scuba diving, and swimming pools."
+                ],
+                [
+                    "this product belongs to Underwater Photography featuring dome ports for over-under split shots."
+                ],
+                [
+                    "this product belongs to Underwater Photography designed with O-ring seals to prevent water leakage."
+                ],
+                [
+                    "this product belongs to Underwater Photography capturing the unique lighting and textures of the ocean."
+                ],
+                [
+                    "this product belongs to Underwater Photography including macro wet lenses for tiny sea creatures."
+                ],
+                [
+                    "this product belongs to Underwater Photography essential for documenting aquatic biodiversity."
+                ],
+                [
+                    "this product belongs to Underwater Photography requiring equipment rated for specific pressure depths."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "computer",
+        "description": {
+            "Computer Accessories & Peripherals": [
+                [
+                    "this is Computer Accessories & Peripherals category which upgrades your computing setup with essential tools."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category featuring keyboards ranging from mechanical to membrane types."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category including mice and trackpads for precise cursor control."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category offering high-definition webcams for video conferencing."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category comprising printers like laser and inkjet for document creation."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category including scanners to digitize physical documents and photos."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category designed to boost productivity and streamline workflow."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category focusing on ergonomics with wrist rests and adjustable stands."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category featuring USB hubs to expand connectivity options."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category including headsets and microphones for audio communication."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category offering mouse pads and desk mats for surface protection."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category comprising uninterruptible power supplies (UPS) and surge protectors."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category featuring KVM switches to control multiple computers."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category including gaming controllers and joysticks."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category offering cables and adapters for various peripheral connections."
+                ],
+                [
+                    "this is Computer Accessories & Peripherals category encompassing drawing tablets for digital art."
+                ]
+            ],
+            "Tablet Accessories": [
+                [
+                    "this is Tablet Accessories category which enhances the functionality and protection of your tablet."
+                ],
+                [
+                    "this is Tablet Accessories category featuring rugged cases and sleek covers for device safety."
+                ],
+                [
+                    "this is Tablet Accessories category including stylus pens for drawing and taking handwritten notes."
+                ],
+                [
+                    "this is Tablet Accessories category offering detachable keyboards to convert tablets into productivity stations."
+                ],
+                [
+                    "this is Tablet Accessories category comprising adjustable stands for comfortable viewing angles."
+                ],
+                [
+                    "this is Tablet Accessories category providing screen protectors to prevent scratches and cracks."
+                ],
+                [
+                    "this is Tablet Accessories category ensuring a personalized and secure tablet experience."
+                ],
+                [
+                    "this is Tablet Accessories category including portable chargers and power banks for on-the-go energy."
+                ],
+                [
+                    "this is Tablet Accessories category featuring connectivity adapters like USB-OTG cables."
+                ],
+                [
+                    "this is Tablet Accessories category offering car mounts for using tablets as navigation displays."
+                ],
+                [
+                    "this is Tablet Accessories category comprising skins and decals for aesthetic customization."
+                ],
+                [
+                    "this is Tablet Accessories category including grip holders to prevent accidental drops."
+                ],
+                [
+                    "this is Tablet Accessories category featuring docking stations for desktop-like integration."
+                ],
+                [
+                    "this is Tablet Accessories category offering privacy filters for sensitive screen data."
+                ],
+                [
+                    "this is Tablet Accessories category encompassing cleaning kits for tablet maintenance."
+                ],
+                [
+                    "this is Tablet Accessories category specific to enhancing the portability of slate devices."
+                ]
+            ],
+            "Laptop Accessories": [
+                [
+                    "this is Laptop Accessories category which enhances your laptop experience with convenience and functionality."
+                ],
+                [
+                    "this is Laptop Accessories category featuring protective sleeves and carry cases for travel."
+                ],
+                [
+                    "this is Laptop Accessories category including cooling pads to manage thermal performance during heavy use."
+                ],
+                [
+                    "this is Laptop Accessories category offering portable external hard drives for expanded storage."
+                ],
+                [
+                    "this is Laptop Accessories category comprising wireless mice for better navigation than trackpads."
+                ],
+                [
+                    "this is Laptop Accessories category featuring privacy screens to block side-angle viewing."
+                ],
+                [
+                    "this is Laptop Accessories category providing portable speakers for improved audio quality."
+                ],
+                [
+                    "this is Laptop Accessories category including docking stations and port replicators."
+                ],
+                [
+                    "this is Laptop Accessories category offering laptop locks and security cables for theft prevention."
+                ],
+                [
+                    "this is Laptop Accessories category comprising replacement power adapters and chargers."
+                ],
+                [
+                    "this is Laptop Accessories category featuring webcam covers for privacy protection."
+                ],
+                [
+                    "this is Laptop Accessories category including keyboard skins to protect against spills and dust."
+                ],
+                [
+                    "this is Laptop Accessories category offering laptop stands and risers for ergonomic positioning."
+                ],
+                [
+                    "this is Laptop Accessories category comprising decals and stickers for personalization."
+                ],
+                [
+                    "this is Laptop Accessories category featuring USB lights for working in low-light conditions."
+                ],
+                [
+                    "this is Laptop Accessories category specifically designed to complement clamshell mobile computers."
+                ]
+            ],
+            "Computers & Tablets": [
+                [
+                    "this is Computers & Tablets category which explores a wide range of devices for personal and professional use."
+                ],
+                [
+                    "this is Computers & Tablets category featuring powerful desktop PCs for gaming and workstations."
+                ],
+                [
+                    "this is Computers & Tablets category including portable laptops ranging from ultrabooks to gaming rigs."
+                ],
+                [
+                    "this is Computers & Tablets category offering versatile 2-in-1 devices with detachable or 360-degree hinges."
+                ],
+                [
+                    "this is Computers & Tablets category comprising sleek tablets for media consumption and light productivity."
+                ],
+                [
+                    "this is Computers & Tablets category offering cutting-edge machines that deliver high performance."
+                ],
+                [
+                    "this is Computers & Tablets category featuring All-in-One (AIO) computers with integrated displays."
+                ],
+                [
+                    "this is Computers & Tablets category including mini PCs for space-saving computing solutions."
+                ],
+                [
+                    "this is Computers & Tablets category offering Chromebooks for cloud-centric workflows."
+                ],
+                [
+                    "this is Computers & Tablets category comprising ruggedized laptops for field use."
+                ],
+                [
+                    "this is Computers & Tablets category featuring netbooks for basic computing tasks."
+                ],
+                [
+                    "this is Computers & Tablets category including barebone systems for custom completion."
+                ],
+                [
+                    "this is Computers & Tablets category focusing on mobility and battery life for travelers."
+                ],
+                [
+                    "this is Computers & Tablets category offering devices running various operating systems like Windows, macOS, and Android."
+                ],
+                [
+                    "this is Computers & Tablets category comprising thin clients for enterprise network environments."
+                ],
+                [
+                    "this is Computers & Tablets category encompassing the core computing hardware units."
+                ]
+            ],
+            "Computer Components": [
+                [
+                    "this is Computer Components category which builds or upgrades custom computers with high-performance parts."
+                ],
+                [
+                    "this is Computer Components category featuring central processing units (CPUs) from major manufacturers."
+                ],
+                [
+                    "this is Computer Components category including motherboards that serve as the system backbone."
+                ],
+                [
+                    "this is Computer Components category offering graphics cards (GPUs) for rendering and gaming."
+                ],
+                [
+                    "this is Computer Components category comprising Random Access Memory (RAM) modules for multitasking."
+                ],
+                [
+                    "this is Computer Components category focusing on cooling solutions like fans, heatsinks, and liquid coolers."
+                ],
+                [
+                    "this is Computer Components category providing power, speed, and customization for unique needs."
+                ],
+                [
+                    "this is Computer Components category including computer cases and chassis in various form factors."
+                ],
+                [
+                    "this is Computer Components category offering power supply units (PSUs) to drive the system."
+                ],
+                [
+                    "this is Computer Components category comprising sound cards for high-fidelity audio output."
+                ],
+                [
+                    "this is Computer Components category featuring optical drives for reading and writing discs."
+                ],
+                [
+                    "this is Computer Components category including thermal paste for heat transfer efficiency."
+                ],
+                [
+                    "this is Computer Components category offering expansion cards like network or capture cards."
+                ],
+                [
+                    "this is Computer Components category comprising case lighting and RGB accessories for aesthetics."
+                ],
+                [
+                    "this is Computer Components category featuring fan controllers and cable management supplies."
+                ],
+                [
+                    "this is Computer Components category essential for PC building enthusiasts and system integrators."
+                ]
+            ],
+            "Data Storage": [
+                [
+                    "this is Data Storage category which keeps your digital files safe and organized."
+                ],
+                [
+                    "this is Data Storage category featuring internal Solid State Drives (SSD) for fast boot speeds."
+                ],
+                [
+                    "this is Data Storage category including internal Hard Disk Drives (HDD) for high-capacity storage."
+                ],
+                [
+                    "this is Data Storage category offering external drives for portable backup solutions."
+                ],
+                [
+                    "this is Data Storage category comprising USB flash drives for easy data transfer."
+                ],
+                [
+                    "this is Data Storage category focusing on Network-Attached Storage (NAS) for centralized file access."
+                ],
+                [
+                    "this is Data Storage category featuring Secure Digital (SD) and microSD memory cards."
+                ],
+                [
+                    "this is Data Storage category offering secure storage options to backup valuable data."
+                ],
+                [
+                    "this is Data Storage category comprising NVMe M.2 drives for next-generation performance."
+                ],
+                [
+                    "this is Data Storage category including drive enclosures and docking stations."
+                ],
+                [
+                    "this is Data Storage category featuring blank media discs like DVDs and Blu-rays."
+                ],
+                [
+                    "this is Data Storage category offering RAID systems for data redundancy."
+                ],
+                [
+                    "this is Data Storage category comprising tape drives for long-term archival."
+                ],
+                [
+                    "this is Data Storage category focusing on enterprise-grade storage solutions."
+                ],
+                [
+                    "this is Data Storage category including Thunderbolt drives for high-bandwidth workflows."
+                ],
+                [
+                    "this is Data Storage category essential for expanding digital capacity."
+                ]
+            ],
+            "Networking Products": [
+                [
+                    "this is Networking Products category which establishes seamless connectivity for home or office."
+                ],
+                [
+                    "this is Networking Products category featuring wireless routers to broadcast Wi-Fi signals."
+                ],
+                [
+                    "this is Networking Products category including network switches for connecting wired devices."
+                ],
+                [
+                    "this is Networking Products category offering modems for interfacing with ISPs."
+                ],
+                [
+                    "this is Networking Products category comprising wireless access points to extend network range."
+                ],
+                [
+                    "this is Networking Products category ensuring reliable internet access and file sharing."
+                ],
+                [
+                    "this is Networking Products category featuring networking cables like Cat5e, Cat6, and fiber optics."
+                ],
+                [
+                    "this is Networking Products category including Wi-Fi range extenders and boosters."
+                ],
+                [
+                    "this is Networking Products category offering mesh networking systems for whole-home coverage."
+                ],
+                [
+                    "this is Networking Products category comprising network interface cards (NICs) and adapters."
+                ],
+                [
+                    "this is Networking Products category focusing on Powerline adapters for data over electrical wiring."
+                ],
+                [
+                    "this is Networking Products category featuring patch panels for organized cable management."
+                ],
+                [
+                    "this is Networking Products category including hardware firewalls and VPN routers for security."
+                ],
+                [
+                    "this is Networking Products category offering print servers for network printing."
+                ],
+                [
+                    "this is Networking Products category comprising Bluetooth adapters and dongles."
+                ],
+                [
+                    "this is Networking Products category essential for building Local Area Networks (LANs)."
+                ]
+            ],
+            "Monitors": [
+                [
+                    "this is Monitors category which upgrades your visual experience with high-quality displays."
+                ],
+                [
+                    "this is Monitors category featuring standard LCD and LED screens for everyday use."
+                ],
+                [
+                    "this is Monitors category including high refresh rate panels designed for gaming."
+                ],
+                [
+                    "this is Monitors category offering IPS monitors for color accuracy in graphic design."
+                ],
+                [
+                    "this is Monitors category comprising ultrawide monitors for immersive productivity."
+                ],
+                [
+                    "this is Monitors category delivering stunning visuals and optimal viewing angles."
+                ],
+                [
+                    "this is Monitors category featuring 4K and high-resolution displays for detail."
+                ],
+                [
+                    "this is Monitors category including curved monitors for enhanced field of view."
+                ],
+                [
+                    "this is Monitors category offering portable monitors for dual-screen travel setups."
+                ],
+                [
+                    "this is Monitors category comprising touchscreen monitors for interactive control."
+                ],
+                [
+                    "this is Monitors category featuring monitors with built-in speakers and webcams."
+                ],
+                [
+                    "this is Monitors category including monitor arms and VESA mounts for ergonomic positioning."
+                ],
+                [
+                    "this is Monitors category offering privacy filters specifically sized for desktop screens."
+                ],
+                [
+                    "this is Monitors category comprising professional-grade displays with hardware calibration."
+                ],
+                [
+                    "this is Monitors category featuring blue light reduction and flicker-free technologies."
+                ],
+                [
+                    "this is Monitors category essential for visualizing computer output."
+                ]
+            ],
+            "Servers": [
+                [
+                    "this is Servers category which powers business or organization computing infrastructures."
+                ],
+                [
+                    "this is Servers category featuring tower servers suitable for small office environments."
+                ],
+                [
+                    "this is Servers category including rack-mounted servers for data center installation."
+                ],
+                [
+                    "this is Servers category offering blade servers for high-density computing."
+                ],
+                [
+                    "this is Servers category comprising server-grade motherboards and processors (e.g., Xeon, EPYC)."
+                ],
+                [
+                    "this is Servers category offering robust computing power and storage capacity."
+                ],
+                [
+                    "this is Servers category featuring ECC (Error-Correcting Code) memory for system stability."
+                ],
+                [
+                    "this is Servers category including redundant power supplies for uptime reliability."
+                ],
+                [
+                    "this is Servers category focusing on enterprise-grade solutions for virtualization."
+                ],
+                [
+                    "this is Servers category featuring specialized server chassis and cabinets."
+                ],
+                [
+                    "this is Servers category including remote management modules (KVM over IP)."
+                ],
+                [
+                    "this is Servers category offering hot-swappable drive bays for easy maintenance."
+                ],
+                [
+                    "this is Servers category comprising network storage servers and SAN appliances."
+                ],
+                [
+                    "this is Servers category specifically designed for continuous 24/7 operation."
+                ],
+                [
+                    "this is Servers category featuring advanced cooling systems for high-load thermal management."
+                ],
+                [
+                    "this is Servers category serving as the backbone for network services and applications."
+                ]
+            ],
+            "Tablet Replacement Parts": [
+                [
+                    "this is Tablet Replacement Parts category which extends the life of tablets by fixing damage."
+                ],
+                [
+                    "this is Tablet Replacement Parts category featuring replacement LCD screens and digitizers."
+                ],
+                [
+                    "this is Tablet Replacement Parts category including battery replacements to restore charge capacity."
+                ],
+                [
+                    "this is Tablet Replacement Parts category offering charging ports and flex cables."
+                ],
+                [
+                    "this is Tablet Replacement Parts category comprising camera modules for front and rear repair."
+                ],
+                [
+                    "this is Tablet Replacement Parts category helping to restore your tablet's functionality."
+                ],
+                [
+                    "this is Tablet Replacement Parts category featuring housing shells and back covers."
+                ],
+                [
+                    "this is Tablet Replacement Parts category including home buttons and volume keys."
+                ],
+                [
+                    "this is Tablet Replacement Parts category offering adhesive strips and waterproof seals."
+                ],
+                [
+                    "this is Tablet Replacement Parts category comprising loudspeakers and microphone components."
+                ],
+                [
+                    "this is Tablet Replacement Parts category featuring motherboard logic boards (for advanced repair)."
+                ],
+                [
+                    "this is Tablet Replacement Parts category including SIM card trays and slots."
+                ],
+                [
+                    "this is Tablet Replacement Parts category offering specialized toolkits for tablet disassembly."
+                ],
+                [
+                    "this is Tablet Replacement Parts category focusing on OEM and high-quality third-party spares."
+                ],
+                [
+                    "this is Tablet Replacement Parts category comprising Wi-Fi and antenna signal cables."
+                ],
+                [
+                    "this is Tablet Replacement Parts category essential for DIY repair and refurbishment."
+                ]
+            ]
+        }
+    },
+    {
+        "dataset": "history",
+        "description": {
+            "World": [
+                [
+                    "this book belongs to World which explores global events and trends throughout history."
+                ],
+                [
+                    "this book belongs to World analyzing the history of globalization and international trade networks."
+                ],
+                [
+                    "this book belongs to World covering major pandemics and their impact on global populations."
+                ],
+                [
+                    "this book belongs to World discussing the age of exploration and cross-continental interactions."
+                ],
+                [
+                    "this book belongs to World examining the rise and fall of global empires in a comparative context."
+                ],
+                [
+                    "this book belongs to World focusing on the Industrial Revolution and its worldwide consequences."
+                ],
+                [
+                    "this book belongs to World chronicling the history of human rights and international organizations."
+                ],
+                [
+                    "this book belongs to World exploring environmental history and climate change over centuries."
+                ],
+                [
+                    "this book belongs to World detailing the general history of the 20th century across all continents."
+                ],
+                [
+                    "this book belongs to World investigating the history of science and technology on a global scale."
+                ],
+                [
+                    "this book belongs to World offering a comprehensive overview of civilization from prehistory to the present."
+                ],
+                [
+                    "this book belongs to World discussing migration patterns and the diaspora of peoples."
+                ],
+                [
+                    "this book belongs to World analyzing the history of major world religions and their spread."
+                ],
+                [
+                    "this book belongs to World covering the history of piracy and maritime trade routes."
+                ],
+                [
+                    "this book belongs to World focusing on culinary history and the exchange of food crops."
+                ],
+                [
+                    "this book belongs to World examining the history of money, banking, and global economics."
+                ]
+            ],
+            "Americas": [
+                [
+                    "this book belongs to Americas which delves into the rich history of North, Central, and South America."
+                ],
+                [
+                    "this book belongs to Americas covering the Pre-Columbian era and indigenous civilizations."
+                ],
+                [
+                    "this book belongs to Americas detailing the European colonization and the Atlantic slave trade."
+                ],
+                [
+                    "this book belongs to Americas focusing on the American Revolutionary War and independence movements."
+                ],
+                [
+                    "this book belongs to Americas examining the history of the United States from colonial times to the present."
+                ],
+                [
+                    "this book belongs to Americas chronicling the Civil War and the Reconstruction era."
+                ],
+                [
+                    "this book belongs to Americas exploring the history of Canada, including fur trade and confederation."
+                ],
+                [
+                    "this book belongs to Americas discussing the Mexican Revolution and Latin American politics."
+                ],
+                [
+                    "this book belongs to Americas analyzing the history of the Caribbean islands and piracy."
+                ],
+                [
+                    "this book belongs to Americas covering the cultural and social history of Brazil and the Amazon."
+                ],
+                [
+                    "this book belongs to Americas investigating the history of Native American tribes and treaties."
+                ],
+                [
+                    "this book belongs to Americas detailing the westward expansion and the concept of Manifest Destiny."
+                ],
+                [
+                    "this book belongs to Americas focusing on the Cold War dynamics in Latin America."
+                ],
+                [
+                    "this book belongs to Americas exploring the history of the Andes and Inca heritage in modern times."
+                ],
+                [
+                    "this book belongs to Americas discussing immigration waves to the New World."
+                ],
+                [
+                    "this book belongs to Americas covering the history of women and civil rights in the Americas."
+                ]
+            ],
+            "Asia": [
+                [
+                    "this book belongs to Asia which focuses on the diverse cultures and historical developments in Asia."
+                ],
+                [
+                    "this book belongs to Asia covering the dynastic history of Imperial China."
+                ],
+                [
+                    "this book belongs to Asia detailing the history of the Indian subcontinent and the British Raj."
+                ],
+                [
+                    "this book belongs to Asia exploring the Samurai culture and feudal history of Japan."
+                ],
+                [
+                    "this book belongs to Asia discussing the Silk Road and trade routes connecting East and West."
+                ],
+                [
+                    "this book belongs to Asia examining the history of Southeast Asian kingdoms and colonization."
+                ],
+                [
+                    "this book belongs to Asia chronicling the Korean War and the division of the Korean peninsula."
+                ],
+                [
+                    "this book belongs to Asia focusing on the spread of Buddhism, Hinduism, and Confucianism."
+                ],
+                [
+                    "this book belongs to Asia investigating the Mongol Empire and Genghis Khan."
+                ],
+                [
+                    "this book belongs to Asia covering the modernization and industrialization of Asian nations."
+                ],
+                [
+                    "this book belongs to Asia discussing the Vietnam War and the Indochina conflicts."
+                ],
+                [
+                    "this book belongs to Asia analyzing the history of Central Asian steppes and nomadic tribes."
+                ],
+                [
+                    "this book belongs to Asia detailing the Meiji Restoration and the rise of modern Japan."
+                ],
+                [
+                    "this book belongs to Asia exploring the Cultural Revolution and modern Chinese history."
+                ],
+                [
+                    "this book belongs to Asia covering the partition of India and Pakistan."
+                ],
+                [
+                    "this book belongs to Asia examining the art, literature, and philosophy of Asian civilizations."
+                ]
+            ],
+            "Military": [
+                [
+                    "this book belongs to Military which examines wars, conflicts, military strategy, and their impact on history."
+                ],
+                [
+                    "this book belongs to Military detailing specific battles, campaigns, and tactical maneuvers."
+                ],
+                [
+                    "this book belongs to Military analyzing the history of weaponry from swords to nuclear arms."
+                ],
+                [
+                    "this book belongs to Military focusing on the biographies of famous generals and military leaders."
+                ],
+                [
+                    "this book belongs to Military covering the strategic history of World War I and trench warfare."
+                ],
+                [
+                    "this book belongs to Military examining the global operations and battles of World War II."
+                ],
+                [
+                    "this book belongs to Military investigating naval history, warships, and maritime combat."
+                ],
+                [
+                    "this book belongs to Military discussing the evolution of aviation warfare and fighter jets."
+                ],
+                [
+                    "this book belongs to Military exploring the history of special forces and espionage."
+                ],
+                [
+                    "this book belongs to Military analyzing the logistics, uniforms, and insignias of armies."
+                ],
+                [
+                    "this book belongs to Military focusing on the American Civil War battles and regiments."
+                ],
+                [
+                    "this book belongs to Military covering the history of tanks and armored vehicles."
+                ],
+                [
+                    "this book belongs to Military discussing the philosophy of war, such as Sun Tzu's Art of War."
+                ],
+                [
+                    "this book belongs to Military examining ancient warfare tactics like the Roman legions."
+                ],
+                [
+                    "this book belongs to Military detailing the history of guerrilla warfare and insurgencies."
+                ],
+                [
+                    "this book belongs to Military exploring the social impact of war on veterans and civilians."
+                ]
+            ],
+            "Europe": [
+                [
+                    "this book belongs to Europe which covers the complex history of the European continent."
+                ],
+                [
+                    "this book belongs to Europe focusing on the Middle Ages, feudalism, and knights."
+                ],
+                [
+                    "this book belongs to Europe detailing the Renaissance art, culture, and scientific rebirth."
+                ],
+                [
+                    "this book belongs to Europe examining the French Revolution and the Napoleonic Wars."
+                ],
+                [
+                    "this book belongs to Europe covering the history of the British Monarchy and the Tudors."
+                ],
+                [
+                    "this book belongs to Europe discussing the Protestant Reformation and religious wars."
+                ],
+                [
+                    "this book belongs to Europe exploring the history of the Vikings and Norse mythology."
+                ],
+                [
+                    "this book belongs to Europe chronicling the rise and fall of the Holy Roman Empire."
+                ],
+                [
+                    "this book belongs to Europe investigating the Holocaust and the European theater of WWII."
+                ],
+                [
+                    "this book belongs to Europe focusing on the Victorian era and the Industrial Revolution in Europe."
+                ],
+                [
+                    "this book belongs to Europe covering the history of Ireland and the Celtic heritage."
+                ],
+                [
+                    "this book belongs to Europe discussing the Cold War division and the Berlin Wall."
+                ],
+                [
+                    "this book belongs to Europe analyzing the formation and history of the European Union."
+                ],
+                [
+                    "this book belongs to Europe detailing the Spanish Inquisition and the Age of Discovery."
+                ],
+                [
+                    "this book belongs to Europe exploring the history of Eastern Europe and the Balkans."
+                ],
+                [
+                    "this book belongs to Europe examining the social history of European cities like London and Paris."
+                ]
+            ],
+            "Russia": [
+                [
+                    "this book belongs to Russia which specifically studies the history of Russia, its empires, and its role."
+                ],
+                [
+                    "this book belongs to Russia detailing the rule of the Romanov dynasty and the Tsars."
+                ],
+                [
+                    "this book belongs to Russia covering the Russian Revolution of 1917 and the fall of the monarchy."
+                ],
+                [
+                    "this book belongs to Russia examining the formation and history of the Soviet Union (USSR)."
+                ],
+                [
+                    "this book belongs to Russia focusing on the leadership of figures like Lenin, Stalin, and Putin."
+                ],
+                [
+                    "this book belongs to Russia discussing the Gulag system and political repression."
+                ],
+                [
+                    "this book belongs to Russia exploring the history of Siberia and the Trans-Siberian Railway."
+                ],
+                [
+                    "this book belongs to Russia chronicling Russia's role in World War II (The Great Patriotic War)."
+                ],
+                [
+                    "this book belongs to Russia investigating the Cold War, the space race, and nuclear arms race."
+                ],
+                [
+                    "this book belongs to Russia covering the collapse of the Soviet Union and the transition period."
+                ],
+                [
+                    "this book belongs to Russia analyzing the cultural history of Russian literature, ballet, and art."
+                ],
+                [
+                    "this book belongs to Russia focusing on the relationship between Russia and the West."
+                ],
+                [
+                    "this book belongs to Russia detailing the history of the KGB and Soviet espionage."
+                ],
+                [
+                    "this book belongs to Russia exploring the Crimean War and historical territorial conflicts."
+                ],
+                [
+                    "this book belongs to Russia discussing the Orthodox Church and its influence on Russian history."
+                ],
+                [
+                    "this book belongs to Russia covering the early history of the Kievan Rus."
+                ]
+            ],
+            "Africa": [
+                [
+                    "this book belongs to Africa which explores the vast and diverse histories of African nations and cultures."
+                ],
+                [
+                    "this book belongs to Africa covering ancient African kingdoms like Mali, Songhai, and Kush."
+                ],
+                [
+                    "this book belongs to Africa detailing the history of the trans-Atlantic and trans-Saharan slave trades."
+                ],
+                [
+                    "this book belongs to Africa focusing on the \"Scramble for Africa\" and European colonization."
+                ],
+                [
+                    "this book belongs to Africa examining the struggle for independence and decolonization movements."
+                ],
+                [
+                    "this book belongs to Africa discussing the history of Apartheid in South Africa and Nelson Mandela."
+                ],
+                [
+                    "this book belongs to Africa exploring the diverse cultures, languages, and tribes of the continent."
+                ],
+                [
+                    "this book belongs to Africa chronicling the history of Ancient Egypt (often cross-listed but relevant)."
+                ],
+                [
+                    "this book belongs to Africa investigating modern African politics, economics, and development."
+                ],
+                [
+                    "this book belongs to Africa covering the Zulu wars and military history of African tribes."
+                ],
+                [
+                    "this book belongs to Africa analyzing the history of the Nile, Congo, and Niger river civilizations."
+                ],
+                [
+                    "this book belongs to Africa focusing on the history of Ethiopia as an uncolonized nation."
+                ],
+                [
+                    "this book belongs to Africa detailing the Rwandan genocide and regional conflicts."
+                ],
+                [
+                    "this book belongs to Africa exploring African art, folklore, and oral traditions."
+                ],
+                [
+                    "this book belongs to Africa discussing the African diaspora and Pan-Africanism."
+                ],
+                [
+                    "this book belongs to Africa covering the history of North African Maghreb states."
+                ]
+            ],
+            "Ancient Civilizations": [
+                [
+                    "this book belongs to Ancient Civilizations which investigates the origins, rise, and fall of early civilizations."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations focusing on Ancient Egypt, pharaohs, and pyramids."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations covering the history of Ancient Greece, democracy, and philosophy."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations detailing the rise and fall of the Roman Empire and Republic."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations exploring Mesopotamia, Sumer, and Babylon."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations discussing the archaeology and ruins of lost cities."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations examining the mythology and religions of the ancient world."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations focusing on the Bronze Age and Iron Age transitions."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations covering the Aztecs, Incas, and Mayans (in an archaeological context)."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations detailing the history of the Indus Valley Civilization."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations investigating Biblical history and the ancient Near East."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations exploring the daily life, laws, and customs of ancient peoples."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations covering the Alexander the Great and the Hellenistic period."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations discussing the decipherment of hieroglyphs and cuneiform."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations analyzing ancient warfare, gladiators, and legions."
+                ],
+                [
+                    "this book belongs to Ancient Civilizations focusing on pre-historic humans and the neolithic revolution."
+                ]
+            ],
+            "Middle East": [
+                [
+                    "this book belongs to Middle East which examines the history of the Middle East, including its cultures."
+                ],
+                [
+                    "this book belongs to Middle East detailing the rise of Islam and the history of the Caliphates."
+                ],
+                [
+                    "this book belongs to Middle East covering the Ottoman Empire and its dominance in the region."
+                ],
+                [
+                    "this book belongs to Middle East focusing on the Crusades from the Middle Eastern perspective."
+                ],
+                [
+                    "this book belongs to Middle East exploring the history of the Persian Empire (Iran)."
+                ],
+                [
+                    "this book belongs to Middle East discussing the Israeli-Palestinian conflict and modern geopolitics."
+                ],
+                [
+                    "this book belongs to Middle East analyzing the history of Zionism and the formation of Israel."
+                ],
+                [
+                    "this book belongs to Middle East covering the Gulf Wars and history of Iraq and Kuwait."
+                ],
+                [
+                    "this book belongs to Middle East investigating the Arab Spring and contemporary revolutions."
+                ],
+                [
+                    "this book belongs to Middle East focusing on the history of Saudi Arabia and the discovery of oil."
+                ],
+                [
+                    "this book belongs to Middle East detailing the Armenian Genocide and late Ottoman history."
+                ],
+                [
+                    "this book belongs to Middle East exploring the cultural heritage of the Bedouin and Arab tribes."
+                ],
+                [
+                    "this book belongs to Middle East discussing the history of Jerusalem as a holy city."
+                ],
+                [
+                    "this book belongs to Middle East covering the British and French mandates in the Levant."
+                ],
+                [
+                    "this book belongs to Middle East examining the history of Afghanistan and the Great Game."
+                ],
+                [
+                    "this book belongs to Middle East analyzing the Kurdish history and struggle."
+                ]
+            ],
+            "Historical Study & Educational Resources": [
+                [
+                    "this book belongs to Historical Study & Educational Resources which provides tools, guides, and resources for the study."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources featuring textbooks for history students."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources including encyclopedias and reference dictionaries."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources focusing on historiography and historical methods."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources offering guides on genealogy and family history research."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources exploring the philosophy of history."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources providing bibliographies and archival guides."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources including study guides for AP History or standardized tests."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources discussing how to write and research history papers."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources featuring collections of primary source documents."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources offering resources for teaching history in schools."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources focusing on oral history techniques."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources detailing the history of cartography and historical atlases."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources exploring historic preservation and museology."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources including chronologies and timelines of world events."
+                ],
+                [
+                    "this book belongs to Historical Study & Educational Resources providing resources for heraldry and coat of arms research."
+                ]
+            ],
+            "Australia & Oceania": [
+                [
+                    "this book belongs to Australia & Oceania which focuses on the history of Australia, New Zealand, and Pacific Islands."
+                ],
+                [
+                    "this book belongs to Australia & Oceania detailing the Aboriginal and Torres Strait Islander history."
+                ],
+                [
+                    "this book belongs to Australia & Oceania covering the European exploration and Captain James Cook."
+                ],
+                [
+                    "this book belongs to Australia & Oceania discussing the convict era and penal colonies in Australia."
+                ],
+                [
+                    "this book belongs to Australia & Oceania exploring the history of the Maori people and the Treaty of Waitangi."
+                ],
+                [
+                    "this book belongs to Australia & Oceania focusing on the colonization and federation of Australia."
+                ],
+                [
+                    "this book belongs to Australia & Oceania examining the history of Papua New Guinea and Pacific Island nations."
+                ],
+                [
+                    "this book belongs to Australia & Oceania chronicling the ANZACs and their role in World Wars."
+                ],
+                [
+                    "this book belongs to Australia & Oceania discussing the Stolen Generations and indigenous rights."
+                ],
+                [
+                    "this book belongs to Australia & Oceania investigating the Polynesian navigation and settlement."
+                ],
+                [
+                    "this book belongs to Australia & Oceania covering the Gold Rushes in Australia and New Zealand."
+                ],
+                [
+                    "this book belongs to Australia & Oceania focusing on the mutiny on the Bounty and Pitcairn Island."
+                ],
+                [
+                    "this book belongs to Australia & Oceania detailing the history of Hawaii (in the context of Oceania)."
+                ],
+                [
+                    "this book belongs to Australia & Oceania exploring environmental history of the Great Barrier Reef."
+                ],
+                [
+                    "this book belongs to Australia & Oceania discussing the nuclear testing history in the Pacific."
+                ],
+                [
+                    "this book belongs to Australia & Oceania analyzing the modern political history of the region."
+                ]
+            ],
+            "Arctic & Antarctica": [
+                [
+                    "this book belongs to Arctic & Antarctica which explores the history and significance of the polar regions."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica detailing the Heroic Age of Antarctic Exploration."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica focusing on explorers like Shackleton, Amundsen, and Scott."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica covering the search for the Northwest Passage."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica discussing the history of whaling and sealing in polar waters."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica exploring the indigenous history of the Inuit and Arctic peoples."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica chronicling the race to the North and South Poles."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica investigating scientific research stations and climate history."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica focusing on the geopolitics and sovereignty claims in the Arctic."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica detailing survival stories and shipwrecks in the ice."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica covering the history of the Antarctic Treaty System."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica discussing the Franklin Expedition and its mystery."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica exploring the natural history and glaciology of the poles."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica examining military operations and submarines in the Arctic."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica focusing on the trans-polar flights and aviation history."
+                ],
+                [
+                    "this book belongs to Arctic & Antarctica detailing the history of Greenland and Iceland (in polar context)."
+                ]
+            ]
+        }
+    }
+]
