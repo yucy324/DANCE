@@ -4,8 +4,8 @@ This repository contains the implementation of **DANCE** (Dynamic Representative
 
 ## Requirements
 
-- Python 3.8+
-- PyTorch 1.12+
+- Python 3.11
+- PyTorch 2.1.0+cu118
 - PyTorch Geometric
 - transformers
 
@@ -60,4 +60,5 @@ Results will be saved to `logs/` directory.
 Due to space limitations, we only include the **Cora** dataset in this repository.
 
 The framework supports additional datasets with the same preprocessing pipeline.
+
 
